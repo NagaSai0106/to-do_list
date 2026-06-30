@@ -1,0 +1,141 @@
+/* ===========================
+   Import Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* ===========================
+   Global Styles
+=========================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Inter',sans-serif;
+
+}
+
+/* ===========================
+   Body
+=========================== */
+
+body{
+
+    background:linear-gradient(135deg,#4f8dfd,#8e9fff);
+
+}
+
+/* ===========================
+   Main Todo Card
+=========================== */
+
+.todo-card{
+
+    width:100%;
+
+    max-width:500px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.todo-card h2{
+
+    text-align:center;
+
+    color:#1f2937;
+
+    margin-bottom:8px;
+
+}
+
+/* ===========================
+   Subtitle
+=========================== */
+
+.subtitle{
+
+    text-align:center;
+
+    color:#6b7280;
+
+    margin-bottom:25px;
+
+}
+
+/* ===========================
+   Input Box
+=========================== */
+
+.input-group input{
+
+    padding:12px;
+
+    border-radius:10px 0 0 10px !important;
+
+}
+
+/* ===========================
+   Add Button
+=========================== */
+
+.input-group button{
+
+    border-radius:0 10px 10px 0 !important;
+
+    padding:12px 25px;
+
+}
+
+/* ===========================
+   Task List
+=========================== */
+
+.list-group{
+
+    margin-top:25px;
+
+}
+
+/* ===========================
+   Individual Task
+=========================== */
+
+.list-group-item{
+
+    padding:15px;
+
+    margin-bottom:12px;
+
+    border-radius:10px !important;
+
+    border:1px solid #e5e7eb;
+
+    transition:.3s;
+
+}
+
+/* Hover Effect */
+
+.list-group-item:hover{
+
+    transform:translateX(5px);
+
+    background:#f8fafc;
+
+}
